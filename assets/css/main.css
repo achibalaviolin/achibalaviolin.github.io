@@ -518,6 +518,11 @@ button { font: inherit; }
 
 .event-card-featured { grid-column: 1 / -1; }
 
+.event-card-noflyer {
+  grid-column: 1 / -1;
+  grid-template-columns: 1fr;
+}
+
 .event-card-upcoming {
   grid-template-columns: 1fr;
   margin-bottom: 24px;
