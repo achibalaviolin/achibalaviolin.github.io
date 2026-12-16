@@ -532,6 +532,10 @@ button { font: inherit; }
     var(--paper);
 }
 
+.event-card-upcoming.has-flyer {
+  grid-template-columns: minmax(180px, 0.38fr) 1fr;
+}
+
 .event-card .event-details {
   margin-top: 16px;
   color: var(--ink);
@@ -1073,6 +1077,7 @@ footer {
 @media (max-width: 1040px) {
   .nav-links { gap: 14px; }
   .event-card,
+  .event-card-upcoming.has-flyer,
   .film-grid,
   .watch-grid,
   .press-grid,
